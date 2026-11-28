@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: agua-loa-api
+    runtime: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    plan: starter
+    disk:
+      name: agua-loa-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_PATH
+        value: /var/data/agualoa_compartida.db
+      - key: AGUALOA_ADMIN_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://unrivaled-dodol-fca20.netlify.app

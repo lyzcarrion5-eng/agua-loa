@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agua Loa S.A.C. | Pedidos y gestión</title>
+<meta name="description" content="Pide agua Agua Loa en Lima y Callao, sigue tu pedido y gestiona clientes, productos y finanzas.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
+<style>
+:root{--mar:#0b3954;--agua:#1f8a9e;--esp:#e9f3f1;--tapa:#f2b632;--ink:#13232d;--mut:#5d7078;--line:#cfe0dd;--bad:#b3372b;--ok:#1b7f4d}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,"Segoe UI",sans-serif;background:var(--esp);color:var(--ink)}
+h1,h2,h3{font-family:"Iowan Old Style",Georgia,serif;font-weight:700;line-height:1.2}
+.w{max-width:1080px;margin:auto;padding:0 18px}
+header{background:var(--mar);color:#fff;position:sticky;top:0;z-index:5}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0}
+.brand{font-family:Georgia,serif;font-size:1.25rem;font-weight:700}.brand small{display:block;font:400 .75rem system-ui;opacity:.75}
+.nav{display:flex;gap:6px}.nav button{border:2px solid #ffffff55;border-radius:99px;padding:7px 16px;font:600 .9rem system-ui;cursor:pointer;background:none;color:#fff}.nav button.on{background:var(--tapa);border-color:var(--tapa);color:var(--ink)}
+.hero{background:var(--mar);color:#fff;padding:34px 0 54px;border-bottom:6px solid var(--tapa)}
+.hero h1{margin:0 0 8px;font-size:clamp(1.9rem,5vw,3.1rem);max-width:15em}.hero p{margin:0;max-width:34em;opacity:.88}
+h2{margin:28px 0 10px;font-size:1.4rem}h3{margin:0 0 4px;font-size:1.1rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.mut,small{color:var(--mut)}
+.price{font:700 2rem Georgia,serif;color:var(--agua)}.price small{font:400 .85rem system-ui}
+.low{color:var(--bad);font-weight:600}
+.qty{display:flex;align-items:center;gap:14px;margin-top:8px}.qty button{width:44px;height:44px;border-radius:50%;border:2px solid var(--agua);background:#fff;color:var(--agua);font-size:1.4rem;cursor:pointer}.qty output{min-width:28px;text-align:center;font-size:1.25rem;font-weight:700}
+label{display:block;font-weight:600;font-size:.9rem}
+input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #aac6c3;border-radius:8px;font:inherit;background:#fff}
+:focus-visible{outline:3px solid var(--tapa);outline-offset:2px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.btn{border:0;border-radius:10px;padding:12px 22px;font:700 1rem system-ui;background:var(--tapa);color:var(--ink);cursor:pointer}.btn.sm{padding:6px 12px;font-size:.85rem}.btn.g{background:#fff;border:2px solid var(--agua);color:var(--agua)}.btn.r{background:#fbe6e3;color:var(--bad)}
+.msg{font-weight:600;min-height:1.5em;color:var(--bad)}.msg.ok{color:var(--ok)}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}.sum .tot{border-top:1px solid var(--line);margin-top:6px;padding-top:8px;font-size:1.2rem}
+.prog{display:flex;gap:6px;margin-top:10px}.prog span{flex:1;text-align:center;font-size:.75rem;padding:6px 2px;border-radius:6px;background:#e3eeec;color:var(--mut)}.prog span.on{background:var(--agua);color:#fff;font-weight:600}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:12px 0}.kp div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}.kp b{display:block;font:700 1.45rem Georgia,serif;color:var(--agua)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 14px}.tabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 18px;font:600 .95rem system-ui;cursor:pointer}.tabs button.on{background:var(--mar);color:#fff}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-weight:600}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;background:#e3eeec;font-size:.8rem;font-weight:600}
+.nw{max-width:380px;margin:30px auto}
+footer{padding:26px;text-align:center;color:var(--mut);font-size:.85rem}
+[hidden]{display:none!important}
+.hh{display:flex;align-items:center;justify-content:space-between;gap:20px}.art{width:min(300px,38%);flex:none}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chips span{background:#ffffff1f;border:1px solid #ffffff44;border-radius:99px;padding:4px 12px;font-size:.85rem}.ico{width:52px;height:52px;float:right}@media(max-width:640px){.art{display:none}}
+</style>
+</head>
+<body>
+<header><div class="w hd"><div class="brand">Agua Loa S.A.C.<small>Planta embotelladora, Lima y Callao</small></div>
+<div class="nav"><button class="on" data-v="cli">Cliente</button><button data-v="emp">Empresa</button></div></div></header>
+
+<main id="v-cli">
+<div class="hero"><div class="w hh"><div><h1>Agua pura, de la planta a tu puerta.</h1><p>Elige tus productos, registra tu pedido y mira en qué etapa va hasta que llega a tu dirección.</p><div class="chips"><span>Reparto en Lima y Callao</span><span>Boleta o factura</span><span>Seguimiento de tu pedido</span></div></div><svg class="art" viewBox="0 0 300 230" role="img" aria-label="Bidón y botella de agua Agua Loa"><circle cx="150" cy="115" r="105" fill="#ffffff14"/><g transform="translate(60 40)"><rect x="20" y="0" width="30" height="14" rx="3" fill="#f2b632"/><path d="M10 22h50a8 8 0 0 1 8 8v110a12 12 0 0 1-12 12H14A12 12 0 0 1 2 140V30a8 8 0 0 1 8-8z" fill="#7fd0e0"/><path d="M2 90h66v50a12 12 0 0 1-12 12H14A12 12 0 0 1 2 140z" fill="#1f8a9e"/><rect x="14" y="48" width="42" height="22" rx="4" fill="#fff"/><text x="35" y="64" font-size="11" font-weight="700" text-anchor="middle" fill="#0b3954">LOA</text></g><g transform="translate(170 62)"><rect x="19" y="0" width="22" height="12" rx="3" fill="#f2b632"/><path d="M22 12h16v14c0 10 14 14 14 30v88a10 10 0 0 1-10 10H18a10 10 0 0 1-10-10V56c0-16 14-20 14-30z" fill="#7fd0e0"/><path d="M8 100h44v44a10 10 0 0 1-10 10H18A10 10 0 0 1 8 144z" fill="#1f8a9e"/><rect x="14" y="68" width="32" height="20" rx="4" fill="#fff"/><text x="30" y="82" font-size="9" font-weight="700" text-anchor="middle" fill="#0b3954">LOA</text></g><path d="M0 208q37-12 75 0t75 0 75 0 75 0V230H0z" fill="#1f8a9e"/></svg></div></div>
+<div class="w">
+<h2>1. Elige tus productos</h2><div class="grid" id="prods"></div>
+<h2>2. Tus datos de entrega</h2>
+<div class="card"><div class="f">
+<label>DNI (8 dígitos) o RUC (11)<input id="f-doc" inputmode="numeric" maxlength="11"></label>
+<label>Nombre o razón social<input id="f-nom"></label>
+<label>Celular<input id="f-tel" inputmode="numeric" maxlength="9" placeholder="9XXXXXXXX"></label>
+<label>Distrito<select id="f-dist"></select></label>
+<label>Dirección<input id="f-dir"></label>
+<label>Fecha de entrega<input id="f-fe" type="date"></label>
+<label>Franja horaria<select id="f-fr"></select></label>
+<label>Medio de pago<select id="f-pg"></select></label>
+</div></div>
+<h2>3. Revisa y registra</h2>
+<div class="card sum" id="sum"></div>
+<button class="btn" id="f-go">Registrar pedido</button><p class="msg" id="f-msg" role="status"></p>
+<h2>Consulta el estado de tu pedido</h2>
+<div class="card"><div class="f"><label>Código (ejemplo AL-0001) o DNI/RUC<input id="t-q"></label><div style="align-self:end"><button class="btn g" id="t-go">Consultar estado</button></div></div></div>
+<div id="t-res"></div>
+</div></main>
+
+<main id="v-emp" hidden><div class="w">
+<section id="login" class="card nw"><h2 style="margin-top:0">Acceso de la empresa</h2>
+<label>Usuario<input id="l-u" autocomplete="username"></label><br>
+<label>Contraseña<input id="l-p" type="password" autocomplete="current-password"></label><br>
+<button class="btn" id="l-go">Ingresar</button><p class="msg" id="l-msg"></p></section>
+
+<section id="panel" hidden>
+<div class="top"><h2>Panel de la empresa</h2><div><button class="btn sm g" id="rs">Reiniciar demo</button> <button class="btn sm g" id="out">Cerrar sesión</button></div></div>
+<div class="kp" id="kp"></div>
+<nav class="tabs" id="tb"><button data-t="ped" class="on">Pedidos</button><button data-t="cli">Clientes</button><button data-t="prod">Productos</button><button data-t="fin">Finanzas</button></nav>
+
+<div id="tb-ped"><div class="card sc" id="l-ped"></div></div>
+
+<div id="tb-cli" hidden><div class="card"><h3>Agregar cliente</h3><div class="f">
+<label>DNI o RUC<input id="c-doc" inputmode="numeric" maxlength="11"></label><label>Nombre o razón social<input id="c-nom"></label>
+<label>Celular<input id="c-tel" inputmode="numeric" maxlength="9"></label><label>Dirección<input id="c-dir"></label></div>
+<p><button class="btn" data-a="addcli">Agregar cliente</button> <span class="msg" id="c-msg"></span></p></div>
+<div class="card sc" id="l-cli"></div></div>
+
+<div id="tb-prod" hidden><div class="card"><h3>Agregar producto</h3><div class="f">
+<label>Nombre<input id="p-nom"></label><label>Precio en S/ (con IGV)<input id="p-pre" type="number" min="0" step="0.01"></label>
+<label>Unidades por paquete (1 si es suelto)<input id="p-paq" type="number" min="1" value="1"></label>
+<label>Precio por mayor en S/ (opcional)<input id="p-pm" type="number" min="0" step="0.01"></label>
+<label>El precio por mayor aplica desde<input id="p-min" type="number" min="1" value="2"></label>
+<label>Stock en unidades<input id="p-st" type="number" min="0" value="0"></label></div>
+<p><button class="btn" data-a="addprod">Agregar producto</button> <span class="msg" id="p-msg"></span></p></div>
+<div class="card sc" id="l-prod"></div></div>
+
+<div id="tb-fin" hidden><div class="card"><h3>Registrar compra</h3><div class="f">
+<label>Proveedor<input id="m-prov"></label><label>Qué compraste<input id="m-con"></label>
+<label>Monto en S/ (sin IGV)<input id="m-mon" type="number" min="0" step="0.01"></label></div>
+<p><button class="btn" data-a="addcmp">Registrar compra</button> <span class="msg" id="m-msg"></span></p></div>
+<div class="card sc"><h3>Compras</h3><div id="l-cmp"></div></div>
+<div class="card sc"><h3>Comprobantes de venta</h3><div id="l-comp"></div></div></div>
+</section>
+</div></main>
+<footer>Agua Loa S.A.C. Demostración académica: los datos se guardan solo en este navegador.</footer>
+
+<script>
+const K="agualoa_nuevo_v1",IGV=1.18,E=["Pendiente","En preparación","En ruta de reparto","Entregado"];
+const DIST=["Lima Cercado","Miraflores","San Isidro","Santiago de Surco","La Molina","San Borja","Los Olivos","San Martín de Porres","San Juan de Lurigancho","Callao"];
+const FR=["08:00 - 10:00","10:00 - 12:00","12:00 - 14:00","14:00 - 16:00","16:00 - 18:00"],PG=["Yape / Plin","Efectivo contra entrega","Transferencia bancaria"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const M=n=>"S/ "+Number(n).toFixed(2);
+function def(){return{prods:[{id:"b",n:"Botella 625 ml",p:15,u:15,pm:15,min:1,st:900},{id:"d",n:"Bidón 20 L",p:20,u:1,pm:19.8,min:2,st:60}],cli:[],ped:[],cmp:[],seq:1,nB:1,nF:1}}
+let S;try{S=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(!S||!S.prods)S=def();
+let Q={};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const hoy=()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};
+const desc=p=>[p.u>1?"Paquete de "+p.u+" unidades":"Por unidad",p.pm<p.p?"desde "+p.min+": "+M(p.pm)+" c/u":""].filter(Boolean).join(", ");
+const precio=(p,q)=>q>=p.min&&p.pm<p.p?p.pm:p.p;
+const disp=p=>Math.floor(p.st/p.u);
+const num=id=>parseFloat($(id).value)||0;
+
+/* ---------- Vista cliente ---------- */
+function calc(){let t=0;const L=[];S.prods.forEach(p=>{const q=Q[p.id]||0;if(q){const x=precio(p,q);L.push({p,q,x,s:q*x});t+=q*x}});return{L,t}}
+function rSum(){const{L,t}=calc();$("sum").innerHTML=L.length?L.map(l=>`<div><span>${l.q} × ${esc(l.p.n)}${l.p.u>1?" (paquete de "+l.p.u+")":""} a ${M(l.x)}</span><b>${M(l.s)}</b></div>`).join("")+`<div><span>Subtotal (operación gravada)</span><span>${M(t/IGV)}</span></div><div><span>IGV (18%)</span><span>${M(t-t/IGV)}</span></div><div class="tot"><span>Total a pagar</span><b>${M(t)}</b></div>`:'<p class="mut" style="margin:0">Aún no elegiste productos. Los precios ya incluyen IGV.</p>'}
+const ico=p=>p.id==="d"?'<svg class="ico" viewBox="0 0 40 60" aria-hidden="true"><rect x="12" y="0" width="16" height="8" rx="2" fill="#f2b632"/><path d="M6 12h28a5 5 0 0 1 5 5v36a5 5 0 0 1-5 5H6a5 5 0 0 1-5-5V17a5 5 0 0 1 5-5z" fill="#7fd0e0"/><path d="M1 36h38v17a5 5 0 0 1-5 5H6a5 5 0 0 1-5-5z" fill="#1f8a9e"/></svg>':'<svg class="ico" viewBox="0 0 40 60" aria-hidden="true"><rect x="14" y="0" width="12" height="7" rx="2" fill="#f2b632"/><path d="M16 7h8v8c0 6 9 8 9 18v20a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5V33c0-10 9-12 9-18z" fill="#7fd0e0"/><path d="M7 40h26v13a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5z" fill="#1f8a9e"/></svg>';
+function rProds(){$("prods").innerHTML=S.prods.map(p=>`<div class="card">${ico(p)}<h3>${esc(p.n)}</h3><p class="mut" style="margin:0">${esc(desc(p))}</p><div class="price">${M(p.p)} <small>${p.u>1?"por paquete":"c/u"}</small></div><p class="${disp(p)<5?"low":"mut"}" style="margin:0">${disp(p)>0?"Disponibles: "+disp(p):"Agotado por ahora"}</p><div class="qty"><button data-q="${p.id}" data-d="-1" aria-label="Quitar uno">−</button><output>${Q[p.id]||0}</output><button data-q="${p.id}" data-d="1" aria-label="Agregar uno">+</button></div></div>`).join("");rSum()}
+$("prods").onclick=e=>{const b=e.target.closest("[data-q]");if(!b)return;const p=S.prods.find(x=>x.id===b.dataset.q),n=(Q[p.id]||0)+Number(b.dataset.d);if(n<0||n>disp(p))return;Q[p.id]=n;rProds()};
+$("f-doc").oninput=()=>{const c=S.cli.find(x=>x.doc===$("f-doc").value.trim());if(c){$("f-nom").value=c.nom;$("f-tel").value=c.tel||"";$("f-dir").value=c.dir||""}};
+$("f-go").onclick=()=>{
+  const m=$("f-msg");m.className="msg";
+  const doc=$("f-doc").value.trim(),nom=$("f-nom").value.trim(),tel=$("f-tel").value.replace(/\s/g,""),dist=$("f-dist").value,dir=$("f-dir").value.trim(),fe=$("f-fe").value,{L,t}=calc();
+  const er=!L.length?"Elige al menos un producto.":!/^(\d{8}|\d{11})$/.test(doc)?"El DNI debe tener 8 dígitos o el RUC 11.":!nom?"Escribe tu nombre o razón social.":!/^9\d{8}$/.test(tel)?"El celular debe tener 9 dígitos y empezar con 9.":!dir?"Escribe la dirección de entrega.":(!fe||fe<hoy())?"Elige una fecha de entrega desde hoy.":"";
+  if(er){m.textContent=er;return}
+  if(L.some(l=>l.q>disp(l.p))){m.textContent="El stock cambió. Revisa las cantidades.";Q={};rProds();return}
+  const cod="AL-"+String(S.seq++).padStart(4,"0");
+  L.forEach(l=>l.p.st-=l.q*l.p.u);
+  S.ped.push({cod,f:new Date().toLocaleString("es-PE"),doc,nom,tel,dist,dir,fe,fr:$("f-fr").value,pg:$("f-pg").value,items:L.map(l=>({id:l.p.id,n:l.p.n,q:l.q,u:l.p.u,x:l.x})),tot:t,est:0,cp:null});
+  const c=S.cli.find(x=>x.doc===doc);if(c)Object.assign(c,{nom,tel,dir});else S.cli.push({doc,nom,tel,dir});
+  Q={};save();rProds();rAll();
+  m.className="msg ok";m.textContent="Pedido "+cod+" registrado. Guarda este código para ver su estado.";
+  $("t-q").value=cod;$("t-go").click();
+};
+$("t-go").onclick=()=>{const v=$("t-q").value.trim().toUpperCase(),r=S.ped.filter(o=>o.cod===v||o.doc===v);
+  $("t-res").innerHTML=r.length?r.slice().reverse().map(o=>`<div class="card"><b>${o.cod}</b> <small>${esc(o.f)}</small><br>${o.items.map(i=>i.q+" × "+esc(i.n)).join(" + ")} <b>${M(o.tot)}</b><div class="prog">${E.map((x,i)=>`<span class="${i<=o.est?"on":""}">${x}</span>`).join("")}</div></div>`).join(""):'<p class="mut">No encontramos pedidos con ese código o documento. Revisa que esté bien escrito.</p>'};
+
+/* ---------- Panel de la empresa ---------- */
+const tabla=(h,f)=>f.length?`<table><tr>${h.map(x=>"<th>"+x+"</th>").join("")}</tr>${f.join("")}</table>`:'<p class="mut">Todavía no hay registros.</p>';
+const ventas=()=>S.ped.filter(o=>o.cp&&!o.cp.dv).reduce((a,o)=>a+o.tot,0);
+function rAll(){
+  const v=ventas(),c=S.cmp.reduce((a,x)=>a+x.mon,0);
+  $("kp").innerHTML=[["Pedidos",S.ped.length],["En curso",S.ped.filter(o=>o.est<3).length],["Ventas con comprobante",M(v)],["Compras",M(c)],["Utilidad estimada",M(v/IGV-c)]].map(a=>`<div><small>${a[0]}</small><b>${a[1]}</b></div>`).join("");
+  $("l-ped").innerHTML=tabla(["Código","Cliente","Detalle","Total","Etapa del proceso"],S.ped.slice().reverse().map(o=>`<tr><td>${o.cod}<br><small>${esc(o.f)}</small></td><td>${esc(o.nom)}<br><small>${esc(o.dist)}, ${esc(o.tel)}</small></td><td>${o.items.map(i=>i.q+" × "+esc(i.n)).join("<br>")}<br><small>${esc(o.fe)}, ${esc(o.fr||"")} · ${esc(o.pg||"")}</small></td><td>${M(o.tot)}</td><td><select data-s="${o.cod}" aria-label="Etapa de ${o.cod}">${E.map((x,i)=>`<option value="${i}"${i===o.est?" selected":""}>${x}</option>`).join("")}</select></td></tr>`));
+  $("l-cli").innerHTML=tabla(["Documento","Nombre","Celular","Dirección","Pedidos"],S.cli.map(c=>`<tr><td>${c.doc}</td><td>${esc(c.nom)}</td><td>${esc(c.tel||"")}</td><td>${esc(c.dir||"")}</td><td>${S.ped.filter(o=>o.doc===c.doc).length}</td></tr>`));
+  $("l-prod").innerHTML=tabla(["Producto","Precio","Stock (unid.)","Para vender","Acciones"],S.prods.map(p=>`<tr><td>${esc(p.n)}<br><small>${esc(desc(p))}</small></td><td>${M(p.p)}</td><td>${p.st}</td><td>${disp(p)}</td><td><button class="btn sm g" data-a="rep" data-k="${p.id}">Reponer</button> <button class="btn sm r" data-a="delp" data-k="${p.id}">Quitar</button></td></tr>`));
+  $("l-cmp").innerHTML=tabla(["Fecha","Proveedor","Detalle","Monto"],S.cmp.map(x=>`<tr><td>${esc(x.f)}</td><td>${esc(x.prov)}</td><td>${esc(x.con)}</td><td>${M(x.mon)}</td></tr>`));
+  $("l-comp").innerHTML=tabla(["Pedido","Cliente","Total","Comprobante","Acción"],S.ped.map(o=>`<tr><td>${o.cod}</td><td>${esc(o.nom)}</td><td>${M(o.tot)}</td><td>${o.cp?(o.cp.dv?'<span class="pill">Devuelto</span> ':"")+o.cp.t+" "+o.cp.s:"Sin emitir"}</td><td>${!o.cp?`<button class="btn sm" data-a="emit" data-k="${o.cod}">Emitir ${o.doc.length===11?"factura":"boleta"}</button>`:o.cp.dv?"":`<button class="btn sm r" data-a="dev" data-k="${o.cod}">Registrar devolución</button>`}</td></tr>`));
+}
+$("panel").onchange=e=>{const s=e.target.dataset.s;if(!s)return;S.ped.find(o=>o.cod===s).est=+e.target.value;save();rAll()};
+$("panel").onclick=e=>{
+  const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,k=b.dataset.k;
+  if(a==="addcli"){const doc=$("c-doc").value.trim(),nom=$("c-nom").value.trim(),m=$("c-msg");
+    if(!/^(\d{8}|\d{11})$/.test(doc)||!nom){m.textContent="Escribe un DNI (8) o RUC (11) y el nombre.";return}
+    const c=S.cli.find(x=>x.doc===doc),d={doc,nom,tel:$("c-tel").value.trim(),dir:$("c-dir").value.trim()};
+    if(c)Object.assign(c,d);else S.cli.push(d);["c-doc","c-nom","c-tel","c-dir"].forEach(i=>$(i).value="");m.textContent="";}
+  if(a==="addprod"){const n=$("p-nom").value.trim(),p=num("p-pre"),u=Math.max(1,Math.floor(num("p-paq"))),m=$("p-msg");
+    if(!n||p<=0){m.textContent="Escribe el nombre y un precio mayor que 0.";return}
+    S.prods.push({id:"p"+Date.now(),n,p,u,pm:num("p-pm")>0?num("p-pm"):p,min:Math.max(1,Math.floor(num("p-min"))),st:Math.max(0,Math.floor(num("p-st")))});
+    ["p-nom","p-pre","p-pm"].forEach(i=>$(i).value="");m.textContent="";rProds()}
+  if(a==="rep"){const p=S.prods.find(x=>x.id===k),n=parseInt(prompt("¿Cuántas unidades quieres agregar al stock?"),10);if(n>0)p.st+=n;rProds()}
+  if(a==="delp"){if(!confirm("¿Quitar este producto de la tienda?"))return;S.prods=S.prods.filter(x=>x.id!==k);delete Q[k];rProds()}
+  if(a==="addcmp"){const prov=$("m-prov").value.trim(),con=$("m-con").value.trim(),mon=num("m-mon"),m=$("m-msg");
+    if(!prov||!con||mon<=0){m.textContent="Completa proveedor, detalle y un monto mayor que 0.";return}
+    S.cmp.push({f:new Date().toLocaleDateString("es-PE"),prov,con,mon});["m-prov","m-con","m-mon"].forEach(i=>$(i).value="");m.textContent=""}
+  if(a==="emit"){const o=S.ped.find(x=>x.cod===k),f=o.doc.length===11;o.cp={t:f?"Factura":"Boleta",s:(f?"F001-":"B001-")+String(f?S.nF++:S.nB++).padStart(5,"0")}}
+  if(a==="dev"){if(!confirm("Se anulará el comprobante y las unidades volverán al stock. ¿Continuar?"))return;const o=S.ped.find(x=>x.cod===k);o.cp.dv=1;o.items.forEach(i=>{const p=S.prods.find(x=>x.id===i.id);if(p)p.st+=i.q*i.u});rProds()}
+  save();rAll();
+};
+$("tb").onclick=e=>{const t=e.target.dataset.t;if(!t)return;document.querySelectorAll("#tb button").forEach(x=>x.classList.toggle("on",x===e.target));["ped","cli","prod","fin"].forEach(x=>$("tb-"+x).hidden=x!==t)};
+$("l-go").onclick=()=>{if($("l-u").value.trim()==="admin"&&$("l-p").value==="loa2026"){$("login").hidden=true;$("panel").hidden=false;$("l-p").value="";$("l-msg").textContent=""}else $("l-msg").textContent="Usuario o contraseña incorrectos."};
+$("l-p").addEventListener("keydown",e=>{if(e.key==="Enter")$("l-go").click()});
+$("out").onclick=()=>{$("panel").hidden=true;$("login").hidden=false};
+$("rs").onclick=()=>{if(!confirm("Se borrarán pedidos, clientes, compras y productos agregados. ¿Continuar?"))return;S=def();Q={};save();rProds();rAll();$("t-res").innerHTML=""};
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("on",x===b));$("v-cli").hidden=b.dataset.v!=="cli";$("v-emp").hidden=b.dataset.v!=="emp";scrollTo(0,0)});
+
+/* ---------- Inicio ---------- */
+$("f-dist").innerHTML=DIST.map(d=>`<option>${d}</option>`).join("");
+$("f-fr").innerHTML=FR.map(x=>`<option>${x}</option>`).join("");$("f-pg").innerHTML=PG.map(x=>`<option>${x}</option>`).join("");
+$("f-fe").value=hoy();$("f-fe").min=hoy();
+rProds();rAll();
+</script>
+</body>
+</html>
